@@ -3,7 +3,27 @@
 <title>How to Find Failed SSH Logins in Linux auth.log | Better Hacker</title>
 <meta name="description" content="Learn how to review Linux auth.log for failed SSH logins, identify useful fields, build a timeline, and document evidence safely.">
 <link rel="canonical" href="https://betterhacker.org/guides/ssh-failed-login-auth-log.html"><link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to Find Failed SSH Logins in Linux auth.log","description":"A beginner guide to reviewing Linux authentication logs for failed SSH logins.","mainEntityOfPage":"https://betterhacker.org/guides/ssh-failed-login-auth-log.html","publisher":{"@type":"Organization","name":"Better Hacker","url":"https://betterhacker.org/"},"url":"https://betterhacker.org/guides/ssh-failed-login-auth-log.html","author":{"@type":"Person","name":"Leonard Apacanis","url":"https://leonapacanis725-web.github.io/leonard-portfolio/"}}</script></head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Find Failed SSH Logins in Linux auth.log",
+  "description": "Beginner walkthrough on reviewing Linux authentication records in auth.log, building an event timeline, and separating evidence from assumptions.",
+  "mainEntityOfPage": "https://betterhacker.org/guides/ssh-failed-login-auth-log.html",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Better Hacker",
+    "url": "https://betterhacker.org/"
+  },
+  "url": "https://betterhacker.org/guides/ssh-failed-login-auth-log.html",
+  "author": {
+    "@type": "Person",
+    "name": "Leonard Apacanis",
+    "url": "https://leonapacanis725-web.github.io/leonard-portfolio/"
+  },
+  "proficiencyLevel": "Beginner"
+}
+</script></head>
 <body><a class="skip-link" href="#main-content">Skip to content</a><nav class="navbar"><a class="logo" href="../index.html">Better <span>Hacker</span></a><ul class="nav-links"><li><a href="../index.html#learn">Lessons</a></li><li><a href="../index.html#labs">Practice</a></li><li><a href="../index.html#portfolio">Portfolio</a></li></ul></nav>
 <main id="main-content" class="section"><p class="section-label">BEGINNER LINUX SECURITY GUIDE</p><h1>How to Find Failed SSH Logins in Linux auth.log</h1>
 <p class="section-intro">Linux authentication logs can help defenders understand when accounts were used and whether repeated login failures deserve investigation. This guide uses a local training system or authorized log sample only.</p>
