@@ -739,6 +739,22 @@ function showNextLessonButton(resultElement, target, name) {
     nextButton
   );
 }
+function showContextualWaitlistPrompt(anchor) {
+  if (!anchor || !anchor.parentNode) return;
+  const lesson = anchor.closest("#fundamentals-lesson");
+  if (!lesson || lesson.querySelector('[data-contextual-waitlist="lesson1"]')) return;
+  const prompt = document.createElement("p");
+  prompt.className = "contextual-waitlist-prompt";
+  prompt.dataset.contextualWaitlist = "lesson1";
+  prompt.appendChild(document.createTextNode("Enjoying the first lesson? "));
+  const link = document.createElement("a");
+  link.href = "#early-access";
+  link.textContent = "Join the Better Hacker early-access list";
+  prompt.appendChild(link);
+  prompt.appendChild(document.createTextNode(" for updates on new lessons and labs."));
+  anchor.insertAdjacentElement("afterend", prompt);
+}
+
   /* =========================
    FUNDAMENTALS LESSON COMPLETION
 ========================= */
@@ -756,6 +772,7 @@ if (fundamentalsCheckButton && fundamentalsCheckAnswer && fundamentalsCheckResul
       localStorage.setItem("betterHackerFundamentalsComplete", "true");
       refreshLearningUI();
       showNextLessonButton(fundamentalsCheckResult, "#networking-lesson", "Networking");
+      showContextualWaitlistPrompt(fundamentalsCheckResult.nextElementSibling || fundamentalsCheckResult);
     } else {
       fundamentalsCheckResult.textContent = "Not quite yet. Review the principle that limits access to only what a person or system needs.";
       fundamentalsCheckResult.className = "feedback-review";
