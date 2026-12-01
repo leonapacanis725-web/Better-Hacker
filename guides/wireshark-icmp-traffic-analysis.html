@@ -3,7 +3,27 @@
 <title>Wireshark ICMP Traffic Analysis for Beginners | Better Hacker</title>
 <meta name="description" content="Learn what ICMP echo requests and replies look like in Wireshark, how to use a display filter, and how to avoid over-interpreting packet captures.">
 <link rel="canonical" href="https://betterhacker.org/guides/wireshark-icmp-traffic-analysis.html"><link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Wireshark ICMP Traffic Analysis for Beginners","description":"A beginner guide to inspecting ICMP traffic in an authorized packet capture.","mainEntityOfPage":"https://betterhacker.org/guides/wireshark-icmp-traffic-analysis.html","publisher":{"@type":"Organization","name":"Better Hacker","url":"https://betterhacker.org/"},"url":"https://betterhacker.org/guides/wireshark-icmp-traffic-analysis.html","author":{"@type":"Person","name":"Leonard Apacanis","url":"https://leonapacanis725-web.github.io/leonard-portfolio/"}}</script></head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Analyze ICMP Traffic in Wireshark",
+  "description": "Beginner guide to filtering ICMP packet captures in Wireshark and interpreting Echo Requests, Echo Replies, and missing responses.",
+  "mainEntityOfPage": "https://betterhacker.org/guides/wireshark-icmp-traffic-analysis.html",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Better Hacker",
+    "url": "https://betterhacker.org/"
+  },
+  "url": "https://betterhacker.org/guides/wireshark-icmp-traffic-analysis.html",
+  "author": {
+    "@type": "Person",
+    "name": "Leonard Apacanis",
+    "url": "https://leonapacanis725-web.github.io/leonard-portfolio/"
+  },
+  "proficiencyLevel": "Beginner"
+}
+</script></head>
 <body><a class="skip-link" href="#main-content">Skip to content</a><nav class="navbar"><a class="logo" href="../index.html">Better <span>Hacker</span></a><ul class="nav-links"><li><a href="../index.html#learn">Lessons</a></li><li><a href="../index.html#labs">Practice</a></li><li><a href="../index.html#portfolio">Portfolio</a></li></ul></nav>
 <main id="main-content" class="section"><p class="section-label">BEGINNER NETWORK ANALYSIS GUIDE</p><h1>Wireshark ICMP Traffic Analysis for Beginners</h1>
 <p class="section-intro">ICMP helps devices report network conditions and test reachability. Wireshark can make ICMP exchanges easier to inspect in a packet capture you are authorized to review.</p>
