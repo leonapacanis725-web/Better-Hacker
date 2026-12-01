@@ -3,7 +3,27 @@
 <title>Use curl to Inspect TLS and Security Headers | Better Hacker</title>
 <meta name="description" content="Learn safe curl commands for reviewing HTTP response headers and TLS connection details on a website you own or are authorized to assess.">
 <link rel="canonical" href="https://betterhacker.org/guides/curl-tls-security-headers.html"><link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Use curl to Inspect TLS and Security Headers","description":"A beginner guide to read-only HTTP header and TLS inspection with curl.","mainEntityOfPage":"https://betterhacker.org/guides/curl-tls-security-headers.html","publisher":{"@type":"Organization","name":"Better Hacker","url":"https://betterhacker.org/"},"url":"https://betterhacker.org/guides/curl-tls-security-headers.html","author":{"@type":"Person","name":"Leonard Apacanis","url":"https://leonapacanis725-web.github.io/leonard-portfolio/"}}</script></head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Inspect TLS & Security Headers with curl",
+  "description": "How to review HTTP response headers, HTTPS redirects, and TLS certificate details safely using read-only curl commands.",
+  "mainEntityOfPage": "https://betterhacker.org/guides/curl-tls-security-headers.html",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Better Hacker",
+    "url": "https://betterhacker.org/"
+  },
+  "url": "https://betterhacker.org/guides/curl-tls-security-headers.html",
+  "author": {
+    "@type": "Person",
+    "name": "Leonard Apacanis",
+    "url": "https://leonapacanis725-web.github.io/leonard-portfolio/"
+  },
+  "proficiencyLevel": "Beginner"
+}
+</script></head>
 <body><a class="skip-link" href="#main-content">Skip to content</a><nav class="navbar"><a class="logo" href="../index.html">Better <span>Hacker</span></a><ul class="nav-links"><li><a href="../index.html#learn">Lessons</a></li><li><a href="../index.html#labs">Practice</a></li><li><a href="../index.html#portfolio">Portfolio</a></li></ul></nav>
 <main id="main-content" class="section"><p class="section-label">BEGINNER WEB SECURITY GUIDE</p><h1>Use curl to Inspect TLS and Security Headers</h1>
 <p class="section-intro"><code>curl</code> is a command-line tool for transferring data. Defenders can use it to inspect responses from a site they own or have permission to assess. These examples make ordinary read-only requests.</p>
