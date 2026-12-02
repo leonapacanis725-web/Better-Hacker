@@ -2533,6 +2533,31 @@ Baseline: no approved account/privilege changes during this period.</pre></div><
 <script src="portfolio-ui.js"></script>
 <script src="attack-box-ui.js"></script>
 <script src="jobs-ui.js"></script>
+<script>
+  // Handle the return from Stripe after a successful checkout.
+  (function () {
+    if (new URLSearchParams(window.location.search).get('pro') !== 'active') return;
+    const jobsSection = document.getElementById('pro-cybersecurity-jobs');
+    if (!jobsSection) return;
+
+    try {
+      window.localStorage.setItem('bh_checkout_return_received', 'true');
+    } catch (error) {
+      // Continue with the return message even if browser storage is unavailable.
+    }
+
+    const banner = document.createElement('p');
+    banner.className = 'jobs-demo-notice';
+    banner.setAttribute('role', 'status');
+    banner.setAttribute('aria-live', 'polite');
+    banner.textContent = 'Thanks for your payment! You are back at the Better Hacker Jobs section.';
+    jobsSection.insertBefore(banner, jobsSection.firstChild);
+
+    window.requestAnimationFrame(function () {
+      jobsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  })();
+</script>
 
 </body>
 </html>
