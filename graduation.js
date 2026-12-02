@@ -64,7 +64,7 @@
   const list = section.querySelector("#graduation-checklist");
   const escapeHtml = value => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
   function isComplete(item) {
-    return item[0] ? localStorage.getItem(item[0]) === "true" : guideProgress[item[1]] === true;
+    return item.length === 3 ? localStorage.getItem(item[0]) === "true" : guideProgress[item[0]] === true;
   }
   function render() {
     let completed = 0;
@@ -72,9 +72,10 @@
       const rows = (group.items || group.guides).map(item => {
         const done = isComplete(item);
         if (done) completed++;
-        const href = item[0] ? item[2] : "/guides/" + item[0];
-        return '<li class="' + (done ? "is-complete" : "") + '"><label><input type="checkbox" data-guide="' + (item[0] ? "" : escapeHtml(item[0])) + '" ' + (done ? "checked disabled" : "") + '> <span>' + escapeHtml(item[1]) + '</span></label>' +
-          (item[0] ? '<a href="' + href + '">Open activity</a>' : '<a href="' + href + '" target="_blank" rel="noopener">Read guide</a>') + '</li>';
+        const isActivity = item.length === 3;
+        const href = isActivity ? item[2] : "/guides/" + item[0];
+        return '<li class="' + (done ? "is-complete" : "") + '"><label><input type="checkbox" data-guide="' + (isActivity ? "" : escapeHtml(item[0])) + '" ' + (done ? "checked disabled" : "") + '> <span>' + escapeHtml(item[1]) + '</span></label>' +
+          (isActivity ? '<a href="' + href + '">Open activity</a>' : '<a href="' + href + '" target="_blank" rel="noopener">Read guide</a>') + '</li>';
       }).join("");
       return '<div class="graduation-group"><h3>' + escapeHtml(group.group) + '</h3><ul>' + rows + '</ul></div>';
     }).join("");
