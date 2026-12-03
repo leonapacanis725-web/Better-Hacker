@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nmap Basics for Beginners: Safe Scan Flags | Better Hacker</title>
+<meta name="description" content="Understand beginner Nmap options such as -sn, -sS, -sT, and -sV, with safe examples for systems you own or are authorized to test.">
+<link rel="canonical" href="https://betterhacker.org/guides/nmap-basics-for-beginners.html"><link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Nmap Basics for Beginners","description":"A safe introduction to common Nmap scan options and responsible lab use.","mainEntityOfPage":"https://betterhacker.org/guides/nmap-basics-for-beginners.html","publisher":{"@type":"Organization","name":"Better Hacker","url":"https://betterhacker.org/"},"proficiencyLevel":"Beginner"}</script></head>
+<body><a class="skip-link" href="#main-content">Skip to content</a><nav class="navbar"><a class="logo" href="../index.html">Better <span>Hacker</span></a><ul class="nav-links"><li><a href="../index.html#learn">Lessons</a></li><li><a href="../index.html#labs">Practice</a></li><li><a href="../index.html#portfolio">Portfolio</a></li></ul></nav>
+<main id="main-content" class="section"><p class="section-label">BEGINNER NETWORK SECURITY GUIDE</p><h1>Nmap Basics for Beginners</h1>
+<p class="section-intro">Nmap is a network discovery and security-auditing tool. It helps authorized administrators understand which hosts respond and which network services appear reachable. Only scan systems you own or have explicit permission to assess.</p>
+<h2>Before you scan</h2><p>Use a local test machine, an intentionally vulnerable training lab, or a network where the owner has approved the exact scope. Confirm the target addresses and permitted scan types first. Do not scan public ranges or workplace networks without written authorization.</p>
+<h2>Common beginner flags</h2><table><thead><tr><th>Option</th><th>What it does</th><th>When to use it</th></tr></thead><tbody>
+<tr><td><code>-sn</code></td><td>Host discovery without a port scan</td><td>Check which hosts appear online within an approved range.</td></tr>
+<tr><td><code>-sT</code></td><td>TCP connect scan</td><td>Uses the operating system's connect call; useful when SYN scan privileges are unavailable.</td></tr>
+<tr><td><code>-sS</code></td><td>TCP SYN scan</td><td>Common TCP scan mode; may require elevated privileges.</td></tr>
+<tr><td><code>-sV</code></td><td>Service/version detection</td><td>Probe open ports to identify likely service software and versions.</td></tr>
+<tr><td><code>-O</code></td><td>Operating-system detection</td><td>Estimate the target OS from network responses; results are not guaranteed.</td></tr>
+</tbody></table>
+<h2>Examples for an authorized lab</h2><p>Replace <code>192.0.2.10</code> with the address of a lab host you control. The TEST-NET address shown here is reserved for documentation and is not a real target.</p><pre><code># Discover hosts in a small, approved lab subnet
+nmap -sn 192.0.2.0/28
+
+# Check common TCP ports on one lab host
+nmap -sT 192.0.2.10
+
+# Identify services on ports you are authorized to assess
+nmap -sV -p 22,80,443 192.0.2.10</code></pre>
+<p>Start with the narrowest scope and a small number of ports. Service detection and OS fingerprinting send additional probes; follow the lab rules and change-control requirements.</p>
+<h2>Understand the results</h2><ul><li><strong>open:</strong> an application accepted a connection or responded as an open service.</li><li><strong>closed:</strong> the host responded, but no application was listening on that port.</li><li><strong>filtered:</strong> a firewall or network behavior prevented Nmap from deciding whether the port is open.</li><li><strong>service/version:</strong> a best-effort fingerprint, not a guarantee that the software is exactly as reported.</li></ul>
+<h2>Record your findings</h2><ol><li>Write down authorization, target scope, date, and scan options.</li><li>Save the output and note any network conditions that could affect results.</li><li>Identify unexpected exposed services and verify them with the system owner.</li><li>Recommend only changes supported by the evidence.</li></ol>
+<p>For more context, review the <a href="../index.html#networking-lesson">free Networking lesson</a> and the <a href="../index.html#security-testing-lesson">Security Testing lesson</a>.</p><nav class="related-guides" aria-label="Related guides"><h2>Continue learning</h2><ul><li><a href="wireshark-icmp-traffic-analysis.html">Analyze ICMP traffic in Wireshark</a></li><li><a href="curl-tls-security-headers.html">Inspect TLS and security headers with curl</a></li></ul></nav><p><a class="primary-button" href="../index.html#guides">Explore all free field guides</a></p></main><footer><p>© 2026 Better Hacker · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p></footer></body></html>
