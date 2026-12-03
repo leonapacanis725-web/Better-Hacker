@@ -33,4 +33,14 @@
 <h2>Build a short investigation timeline</h2><ol><li>Capture the host name and time range.</li><li>Group 4625 failures by account and source.</li><li>Check whether a 4624 success follows the failures.</li><li>Look for 1102 and other related changes.</li><li>Compare with approved work and document uncertainty.</li></ol>
 <p>In an authorized PowerShell session, a read-only example for recent failed logons is:</p><pre><code>Get-WinEvent -FilterHashtable @{LogName="Security"; Id=4625} -MaxEvents 20</code></pre>
 <p><a href="../index.html#active-directory-lesson">Study the free Active Directory lesson</a> and try the <a href="../index.html#practice-library">Windows Security practice track</a>.</p><p>Related portfolio example: <a href="https://github.com/leonapacanis725-web/windows-security-investigation">Windows Security Investigation on GitHub</a>.</p><p><a class="primary-button" href="../index.html#learn">Explore free cybersecurity lessons</a></p><nav class="related-guides" aria-label="Related field guides"><h2>Continue learning</h2><ul><li><a href="ssh-failed-login-auth-log.html">Find failed SSH logins</a></li><li><a href="how-to-write-cybersecurity-investigation-report.html">Write an investigation report</a></li></ul><p>Document what you practise with the <a href="../index.html#portfolio">Better Hacker Learner Portfolio</a>.</p></nav>
+
+<aside class="field-guide-practice-cta review-panel" aria-labelledby="practice-cta-windows-events">
+  <p class="section-label">KEEP PRACTISING</p>
+  <h2 id="practice-cta-windows-events">Continue with defensive log investigation</h2>
+  <p>Review related simulated SOC log evidence in Better Hacker. This opens the relevant Better Hacker learning activity; the field guide itself stays a lightweight static page.</p>
+  <p><a class="primary-button" href="/#investigation-soc">Continue in Better Hacker →</a></p>
+</aside>
+
+<aside class="field-guide-practice-cta review-panel" aria-labelledby="practice-cta-windows-events">
+<p class="section-label">KEEP PRACTISING</p><h2 id="practice-cta-windows-events">Continue with defensive log investigation</h2><p>Review related simulated SOC log evidence in Better Hacker. This opens the relevant Better Hacker learning activity; the field guide remains a lightweight static page.</p><p><a class="primary-button" href="/#investigation-soc">Continue in Better Hacker →</a></p></aside>
 </main><footer><p>© 2026 Better Hacker · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p></footer></body></html>
