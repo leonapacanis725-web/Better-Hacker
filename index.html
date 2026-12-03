@@ -2541,12 +2541,13 @@ Baseline: no approved account/privilege changes during this period.</pre></div><
 <script>
   // Handle the return from Stripe after a successful checkout.
   (function () {
-    if (new URLSearchParams(window.location.search).get('pro') !== 'active') return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('pro') !== 'active' && params.get('checkout') !== 'success') return;
     const jobsSection = document.getElementById('pro-cybersecurity-jobs');
     if (!jobsSection) return;
 
     try {
-      window.localStorage.setItem('bh_checkout_return_received', 'true');
+      if (params.get('checkout') !== 'success') window.localStorage.setItem('bh_checkout_return_received', 'true');
     } catch (error) {
       // Continue with the return message even if browser storage is unavailable.
     }
