@@ -46,9 +46,13 @@ assert "betterHackerCourseReviewResult" in script
 assert index.count('id="course-review"') == 1
 assert 'https://formspree.io/f/xdeobdjl' in script
 assert 'querySelector(".lab-challenge")' not in script
-assert index.index('src="learner-state.js"') < index.index('src="challenges.js"') < index.index('src="achievements.js"') < index.index('src="companion.js"') < index.index('src="script.js"')
 index_parser = Parser()
 index_parser.feed(index)
+ordered_scripts = [Path(source.split("?", 1)[0]).name for source in index_parser.script_sources]
+required_order = ["learner-state.js", "challenges.js", "achievements.js", "companion.js", "script.js"]
+assert [ordered_scripts.index(name) for name in required_order] == sorted(ordered_scripts.index(name) for name in required_order), (
+    f"core script load order changed: {ordered_scripts}"
+)
 assert len(index_parser.script_sources) == len(set(index_parser.script_sources)), f"duplicate script includes: {index_parser.script_sources}"
 assert 'checkout.js' not in index_parser.script_sources, "inactive checkout script must not load on the public beta"
 # Keep the public sitemap aligned with every standalone field guide.
