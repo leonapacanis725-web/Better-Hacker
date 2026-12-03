@@ -88,8 +88,9 @@
     const returnState = new URLSearchParams(global.location.search).get("checkout");
     const returnStatus = global.document.querySelector("#checkout-return-status");
     if (returnStatus && returnState === "success") {
-      returnStatus.textContent = "You returned from checkout. Subscription status must be confirmed securely before Pro access is enabled.";
+      returnStatus.textContent = "Thanks for checking out. Your payment return is being processed; Pro access is enabled only after secure subscription verification.";
       returnStatus.hidden = false;
+      global.document.querySelector("#pro-cybersecurity-jobs")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } else if (returnStatus && returnState === "cancel") {
       returnStatus.textContent = "Checkout was canceled. No subscription was started from this return.";
       returnStatus.hidden = false;
