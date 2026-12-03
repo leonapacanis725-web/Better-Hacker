@@ -18,7 +18,7 @@ A learner must complete every item below:
   - Linux Challenges
   - Defensive Security
 - [ ] All 7 defensive investigations.
-- [ ] All 8 Better Hacker field guides.
+- [ ] All 11 Better Hacker field guides.
 
 Partial completion does not qualify. Reviewing or repeating an activity must not create duplicate completion credit. Existing progress records and stable activity IDs must be preserved.
 
