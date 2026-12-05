@@ -363,3 +363,6 @@ node tests/browser/public-beta-journey.cjs
 
 It completes actual lesson checks, all four Hands-On activities, a Topic Guide, free practice, all guided labs/investigations and Course Review, verifies dashboard/reload/portfolio behavior and clipboard fallbacks, and checks internal anchors and reduced-motion layouts. It sends no live signup requests.
 
+## Creator's Portfolio
+
+Explore the [Leonard Apacanis Cybersecurity Portfolio](https://leonapacanis725-web.github.io/leonard-portfolio/) for related defensive cybersecurity investigations, technical projects, and portfolio documentation.
