@@ -1,0 +1,63 @@
+name: Daily Better Hacker Mastodon Post
+
+on:
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: better-hacker-mastodon-daily
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Publish daily post
+        env:
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import json
+          import os
+          import urllib.parse
+          import urllib.request
+
+          token = os.environ.get("MASTODON_TOKEN", "").strip()
+          instance = os.environ.get("MASTODON_INSTANCE", "").strip().rstrip("/")
+          if not token or not instance:
+              raise SystemExit("Missing MASTODON_TOKEN or MASTODON_INSTANCE repository secret.")
+
+          with open("mastodon_posts.json", encoding="utf-8") as f:
+              posts = json.load(f)
+          if not isinstance(posts, list) or not posts or not all(isinstance(p, str) and p.strip() for p in posts):
+              raise SystemExit("mastodon_posts.json must contain a non-empty list of post strings.")
+
+          day_number = (datetime.datetime.now(datetime.timezone.utc).date() - datetime.date(2026, 1, 1)).days
+          post = posts[day_number % len(posts)]
+          endpoint = instance + "/api/v1/statuses"
+          payload = urllib.parse.urlencode({"status": post}).encode()
+          request = urllib.request.Request(
+              endpoint,
+              data=payload,
+              headers={"Authorization": "Bearer " + token, "Content-Type": "application/x-www-form-urlencoded"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  result = json.loads(response.read().decode("utf-8"))
+                  print("Published Better Hacker Mastodon post.")
+                  print("Status ID:", result.get("id", "unknown"))
+                  print("URL:", result.get("url", "not returned"))
+          except Exception as exc:
+              raise SystemExit("Mastodon publish failed: " + str(exc))
+          PY
