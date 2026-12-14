@@ -22,7 +22,7 @@ jobs:
 
       - name: Publish daily post
         env:
-          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
           MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
         run: |
           python3 - <<'PY'
