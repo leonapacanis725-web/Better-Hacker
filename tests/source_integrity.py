@@ -22,7 +22,7 @@ class Parser(HTMLParser):
             if href.startswith("#"):
                 self.hash_links.append(href[1:])
             elif "://" not in href and not href.startswith("mailto:"):
-                self.local_links.append(href.split("#", 1)[0])
+                self.local_links.append(href.split("?", 1)[0].split("#", 1)[0])
 
 for filename in ("index.html", "privacy.html", "terms.html"):
     html = Path(filename).read_text()
