@@ -366,3 +366,16 @@ It completes actual lesson checks, all four Hands-On activities, a Topic Guide, 
 ## Creator's Portfolio
 
 Explore the [Leonard Apacanis Cybersecurity Portfolio](https://leonapacanis725-web.github.io/leonard-portfolio/) for related defensive cybersecurity investigations, technical projects, and portfolio documentation.
+
+
+## Recent Engineering & Validation
+
+Recent platform maintenance includes automated quality checks and a source-integrity correction:
+
+- **Node.js:** 35 automated tests passed in the validation reported for [PR #80](https://github.com/leonapacanis725-web/Better-Hacker/pull/80).
+- **Python:** the source-integrity check validates local project references. PR #80 updates URL handling so query strings and fragments are removed before checking local file paths.
+- **JavaScript:** syntax validation passed with `node --check script.js`.
+- **Public job listings:** live dataset validation reported 12 listings from five configured sources.
+- **GitHub Actions:** the [verified public job listings workflow](https://github.com/leonapacanis725-web/Better-Hacker/actions/runs/49692858798) completed successfully on the main branch.
+
+PR #80 documents the source-integrity fix and its checks; its merge status should be confirmed on GitHub before treating that change as part of the main branch.
