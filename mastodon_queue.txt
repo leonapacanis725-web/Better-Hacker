@@ -1,4 +1,3 @@
-Cybersecurity is more than tools. It is knowing what to look for, explaining what you found, and choosing safe next steps. Build those habits with Better Hacker: https://betterhacker.org #CyberSecurity
 Small practice sessions add up. Strengthen your defensive skills with guided lessons and hands-on challenges at Better Hacker: https://betterhacker.org #CybersecurityTraining #InfoSec
 Can you explain what a log entry tells you? Better Hacker helps learners build practical investigation habits, one step at a time: https://betterhacker.org #LogAnalysis #BlueTeam
 Learn by doing: explore practical cybersecurity lessons, practice tracks, and field guides designed to make defensive concepts easier to apply. https://betterhacker.org #CyberSecurityLearning
