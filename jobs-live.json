@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "live-job-feed",
-  "generatedAt": "2026-11-23T18:17:34.056Z",
+  "generatedAt": "2026-12-16T01:27:26.146Z",
   "sourceCount": 5,
   "jobs": [
     {
@@ -31,9 +31,9 @@
         "url": "https://www.volexity.com/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/volexity/jobs/4320640009",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -110,9 +110,9 @@
         "url": "https://www.volexity.com/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/volexity/jobs/4323123009",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -189,9 +189,9 @@
         "url": "https://www.volexity.com/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/volexity/jobs/4328838009",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -302,7 +302,7 @@
       "salaryRange": null,
       "datePosted": "2026-11-18",
       "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote UK Compensation Range: £96,300 to £120,400 base plus bonus and equity What You’ll Do: Huntress is looking for a Principal Security Operations Center Analyst based in EMEA to join our rapidly growing team. In this role, you will triage, investigate, respond to, and remediate intrusions daily. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies worldwide from cyber-attacks. This person will also mentor junior team members, allowing them to grow individually and as a team. The Huntress Security Operations Center is an elite team that wakes up daily to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. With the chance to work on various incidents alongside a skilled team, you’ll have the opportunity to accelerate your career and skills, too.&nbsp; Responsibilities: Function as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized Advocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress to deliver exceptional partner outcomes Aid in efforts to build and assure the quality of agentic workflows and investigations Own and complete investigative objectives associated with multi-host intrusions without assistance Triage, investigate, and respond to alerts coming in from the Huntress platform Perform tactical forensic timelining and analysis to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat Investigate suspicious Microsoft M365 and Google Workspace activity Assist in escalations from the product support team for threat-related and SO",
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote UK Compensation Range: £96,300 to £120,400 base plus bonus and equity What You’ll Do: Huntress is looking for a Principal Security Operations Center Analyst based in EMEA to join our rapidly growing team. In this role, you will triage, investigate, respond to, and remediate intrusions daily. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies worldwide from cyber-attacks. This person will also mentor junior team members, allowing them to grow individually and as a team. The Huntress Security Operations Center is an elite team that wakes up daily to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. With the chance to work on various incidents alongside a skilled team, you’ll have the opportunity to accelerate your career and skills, too.&nbsp; Responsibilities: Function as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized Advocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress to deliver exceptional partner outcomes Aid in efforts to build and assure the quality of agentic workflows and investigations Own and complete investigative objectives associated with multi-host intrusions without assistance Triage, investigate, and respond to alerts coming in from the Huntress platform Perform tactical forensic timelining and analysis to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat Investigate suspicious Microsoft M365 and Google Workspace activity Assist in escalations from the product support team for threat-related and SOC-relev",
       "source": {
         "id": "huntress-greenhouse",
         "name": "Greenhouse",
@@ -310,9 +310,9 @@
         "url": "https://www.huntress.com/company/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8206919003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -358,7 +358,7 @@
       "salaryRange": null,
       "datePosted": "2026-11-18",
       "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote Ireland Compensation Range: €108,000 to €140,000 base plus bonus and equity What You’ll Do: Huntress is looking for a Principal Security Operations Center Analyst based in the EMEA region to join our quickly growing team. In this role, you will triage, investigate, respond to, and remediate intrusions daily. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies worldwide from cyber-attacks. This person will also mentor junior team members, allowing them to grow individually and as a team. The Huntress Security Operations Center is an elite team that wakes up daily to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. With the chance to work on various incidents alongside a skilled team, you’ll have the opportunity to accelerate your career and skills, too.&nbsp; Responsibilities: Function as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized Advocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress to deliver exceptional partner outcomes Aid in efforts to build and assure the quality of agentic workflows and investigations Own and complete investigative objectives associated with multi-host intrusions without assistance Triage, investigate, and respond to alerts coming in from the Huntress platform Perform tactical forensic timelining and analysis to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat Investigate suspicious Microsoft M365 and Google Workspace activity Assist in escalations from the product support team for thre",
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote Ireland Compensation Range: €108,000 to €140,000 base plus bonus and equity What You’ll Do: Huntress is looking for a Principal Security Operations Center Analyst based in the EMEA region to join our quickly growing team. In this role, you will triage, investigate, respond to, and remediate intrusions daily. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies worldwide from cyber-attacks. This person will also mentor junior team members, allowing them to grow individually and as a team. The Huntress Security Operations Center is an elite team that wakes up daily to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. With the chance to work on various incidents alongside a skilled team, you’ll have the opportunity to accelerate your career and skills, too.&nbsp; Responsibilities: Function as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized Advocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress to deliver exceptional partner outcomes Aid in efforts to build and assure the quality of agentic workflows and investigations Own and complete investigative objectives associated with multi-host intrusions without assistance Triage, investigate, and respond to alerts coming in from the Huntress platform Perform tactical forensic timelining and analysis to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat Investigate suspicious Microsoft M365 and Google Workspace activity Assist in escalations from the product support team for threat-rela",
       "source": {
         "id": "huntress-greenhouse",
         "name": "Greenhouse",
@@ -366,70 +366,14 @@
         "url": "https://www.huntress.com/company/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8206921003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
         "boardToken": "huntress",
         "requisitionId": "100440",
-        "sourceCategories": [
-          "Security Analysis"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "security-operations",
-            "security-role"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": [
-          {
-            "id": "alert-triage",
-            "label": "Alert Triage",
-            "matchedPhrase": "Security Operations Center",
-            "field": "description"
-          }
-        ]
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "id": "huntress-greenhouse-8206907003",
-      "externalId": "8206907003",
-      "title": "Principal Security Operations Analyst",
-      "employer": "Huntress",
-      "location": {
-        "display": "United States of America",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-11-18",
-      "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations&nbsp; Location: Remote US&nbsp; Compensation Range: $185,000 to $220,000 base plus bonus and equity What You’ll Do:&nbsp; Huntress is looking for a Principal Security Operations Center Analyst to join our quickly growing team. In this role, you will triage, investigate, respond to, and remediate intrusions daily. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies worldwide from cyber-attacks. This person will also mentor junior team members, allowing them to grow individually and as a team. The Huntress Security Operations Center is an elite team that wakes up daily to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. With the chance to work on various incidents alongside a skilled team, you’ll have the opportunity to accelerate your career and skills, too. Responsibilities:&nbsp; Function as the lead liaison between the SOC and other Product and Research teams, influencing Product capabilities and ensuring they can be optimally operationalized Advocate for analyst and operational needs to SOC Leadership, ensuring SOC process and technology allow Huntress to deliver exceptional partner outcomes Aid in efforts to build and assure the quality of agentic workflows and investigations Own and complete investigative objectives associated with multi-host intrusions without assistance Triage, investigate, and respond to alerts coming in from the Huntress platform Perform tactical forensic timelining and analysis to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat Investigate suspicious Microsoft M365 and Google Workspace activity Assist in escalations from the product support team for threat-related and SOC-",
-      "source": {
-        "id": "huntress-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://www.huntress.com/company/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8206907003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "huntress",
-        "requisitionId": "100442",
         "sourceCategories": [
           "Security Analysis"
         ],
@@ -470,7 +414,7 @@
       "salaryRange": null,
       "datePosted": "2026-11-09",
       "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote Australia Compensation Range: $180,000 to $215,000 AUD base plus bonus and equity.&nbsp; &nbsp; What You’ll Do:&nbsp; As our Principal SOC Analyst in Australia, you're the most senior technical voice on the APAC SOC floor, working Monday to Friday. You'll take ownership of the hardest intrusions, turn what the floor sees every day into durable detection and product improvements, and raise the bar for every analyst around you. You'll lead by example as a cultural driver for the team, and you'll help build our Human Led Agentic SOC, where agents handle volume and humans own quality. You'll work closely with Product, Product Research and Detection Engineering &amp; Threat Hunting. We'll also support you in publishing your research through Huntress blogs, webinars and conference talks. Responsibilities:&nbsp;&nbsp; Own complex, multi-host intrusions end to end, from triage through forensic timelining, root cause and remediation, across endpoint, identity (Microsoft 365 / Google Workspace) and SIEM telemetry Act as the SOC's technical partner to Product, Product Research and DE&amp;TH: turn recurring floor pain points into lasting detection, suppression and product fixes rather than workarounds Perform advanced static and dynamic malware analysis, research emerging tradecraft, and publish findings through Huntress content Find repeatable investigation patterns and toil, then design, build and maintain both automation and human-led agentic workflows with Workflow Engine owners, Product and Engineering, with inline QC/QA built in from the start Own quality on the floor: grade AI agent and analyst output, trace misses to their root cause and fix them at the source, and act as final technical reviewer on detection tuning, suppression decisions and high-impact incident reports Provide",
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote Australia Compensation Range: $180,000 to $215,000 AUD base plus bonus and equity.&nbsp; &nbsp; What You’ll Do:&nbsp; As our Principal SOC Analyst in Australia, you're the most senior technical voice on the APAC SOC floor, working Monday to Friday. You'll take ownership of the hardest intrusions, turn what the floor sees every day into durable detection and product improvements, and raise the bar for every analyst around you. You'll lead by example as a cultural driver for the team, and you'll help build our Human Led Agentic SOC, where agents handle volume and humans own quality. You'll work closely with Product, Product Research and Detection Engineering &amp; Threat Hunting. We'll also support you in publishing your research through Huntress blogs, webinars and conference talks. Responsibilities:&nbsp;&nbsp; Own complex, multi-host intrusions end to end, from triage through forensic timelining, root cause and remediation, across endpoint, identity (Microsoft 365 / Google Workspace) and SIEM telemetry Act as the SOC's technical partner to Product, Product Research and DE&amp;TH: turn recurring floor pain points into lasting detection, suppression and product fixes rather than workarounds Perform advanced static and dynamic malware analysis, research emerging tradecraft, and publish findings through Huntress content Find repeatable investigation patterns and toil, then design, build and maintain both automation and human-led agentic workflows with Workflow Engine owners, Product and Engineering, with inline QC/QA built in from the start Own quality on the floor: grade AI agent and analyst output, trace misses to their root cause and fix them at the source, and act as final technical reviewer on detection tuning, suppression decisions and high-impact incident reports Provide technic",
       "source": {
         "id": "huntress-greenhouse",
         "name": "Greenhouse",
@@ -478,9 +422,9 @@
         "url": "https://www.huntress.com/company/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8199536003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -521,130 +465,8 @@
     },
     {
       "schemaVersion": 1,
-      "id": "huntress-greenhouse-7807467003",
-      "externalId": "7807467003",
-      "title": "Principal Security Researcher - EDR (Windows)",
-      "employer": "Huntress",
-      "location": {
-        "display": "United States of America",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-07-17",
-      "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Product Research Location: Remote, US Compensation Range: $200,000 to $230,000 base plus bonus and equity What You’ll Do:&nbsp; The Huntress Product Research team has the unique honor of waking up every morning knowing we’re going to make hackers regret targeting our partners and customers. As a Principal Product Researcher, we’re looking for someone who wants to pour all of their creativity into building and implementing simple solutions that are disproportionately effective at countering these constantly evolving threats. Competitive candidates have experience managing, deploying, and securing SMB environments utilizing a wide variety of security software, best practices, and automation tools. Familiarity with product management, incident response, social engineering, psychology, education, and managed service provider tools is an additional way to differentiate yourself. As you can imagine, success doesn’t happen in a vacuum. An effective Product Researcher fosters highly collaborative environments between the Product, Engineering, and Security teams to accelerate our mission and secure the 99% of businesses that fall below the enterprise poverty line. This collaboration is needed to produce and prioritize a unified technical vision that ultimately delivers our most impactful features and capabilities. We defend over 5M endpoints for 225,000+ mid-sized and small-business customers, and that number continues to grow each month. Given this market’s tighter budget, it’s not financially feasible to assign human analysts to each client. The Security Operations team addresses this challenge head-on by building and scaling highly automated efficiencies—often lightly augmented by our SOC — that make intruders earn every inch of their access while maintaining affordability and healthy gross margins. Roles and Responsibilitie",
-      "source": {
-        "id": "huntress-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://www.huntress.com/company/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/7807467003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "huntress",
-        "requisitionId": "100253",
-        "sourceCategories": [
-          "Product Research"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "security-role"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": [
-          {
-            "id": "alert-triage",
-            "label": "Alert Triage",
-            "matchedPhrase": "Security Operations Center",
-            "field": "description"
-          },
-          {
-            "id": "incident-response",
-            "label": "Incident Response",
-            "matchedPhrase": "incident response",
-            "field": "description"
-          },
-          {
-            "id": "endpoint-security",
-            "label": "Endpoint Security / EDR",
-            "matchedPhrase": "EDR",
-            "field": "title"
-          }
-        ]
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "id": "huntress-greenhouse-8014855003",
-      "externalId": "8014855003",
-      "title": "Principal Software Engineer - Agentic SOC",
-      "employer": "Huntress",
-      "location": {
-        "display": "United States of America",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-10-06",
-      "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Director, Engineering Location: Remote US, Only Compensation: $215,000 to $240,000 base plus bonus and equity What You’ll Do:&nbsp; Huntress is building an Agentic SOC. When our detection pipeline raises a signal, an LLM-based agent picks it up and investigates it end-to-end. It gathers telemetry across our products, reconstructs what happened, and makes a well-documented determination about whether the activity is malicious. Over time, it will take on more of the work itself, growing from resolving routine cases to acting fast when it finds an attack and handing analysts cases with the evidence already assembled. We’re hiring a Principal Software Engineer to head this effort. This system is meant to augment our analysts, not replace them. It takes the high-volume, repetitive work off their plates so they can focus on complex cases and hands-on keyboard intrusions where human expertise matters most. It also reduces toil in the rest of their day by using LLMs to pre-process the output of the tools analysts use constantly, so they start from a clear picture instead of raw telemetry. This isn’t a chatbot bolted onto a dashboard. The system investigates a large volume of signals a day across thousands of customer organizations. Many signals are benign, but some are live intrusions where minutes matter. The telemetry the system reads comes from environments in which attackers are actively operating. Because the system makes real decisions, like closing an investigation or isolating a host, it has to be right, it has to show its work, and it has to know when to hand off to a person. As the technical lead, you’ll own the system’s architecture and direction. That means deciding how an investigation is structured, where deterministic code ends and model reasoning begins, what the agent can and can’t touch, how we know it’s working, and",
-      "source": {
-        "id": "huntress-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://www.huntress.com/company/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8014855003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "huntress",
-        "requisitionId": "100371",
-        "sourceCategories": [
-          "Platform Engineering"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "security-operations"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": [
-          {
-            "id": "alert-triage",
-            "label": "Alert Triage",
-            "matchedPhrase": "SOC",
-            "field": "title"
-          }
-        ]
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "id": "huntress-greenhouse-8039749003",
-      "externalId": "8039749003",
+      "id": "huntress-greenhouse-8042471003",
+      "externalId": "8042471003",
       "title": "Security Operations Analyst",
       "employer": "Huntress",
       "location": {
@@ -658,24 +480,24 @@
       "experienceLevel": "unspecified",
       "categories": [],
       "salaryRange": null,
-      "datePosted": "2026-10-28",
+      "datePosted": "2026-12-07",
       "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Senior Manager, Security Operations Center Location: Remote Australia Compensation Range: $110,000 to $140,000 AUD base plus bonus and equity What You’ll Do:&nbsp; You’re a hands-on SOC Analyst who thrives on detecting and responding to cybercrime. You’ll triage Active Hands-On Keyboard intrusions, track attackers through networks, and help remove them before they achieve their objectives. You’ll contextualise endpoint telemetry, analyse logs, leverage forensic artifacts, and understand malware to uncover the full scope of an intrusion. You give a $ht about protecting customers and improving how the team operates, taking ownership of investigations and acting on the information available. You bring Warrior Spirit to complex incidents, staying resilient and composed under pressure. You are Outcome-Obsessed, measuring your work by the threats contained, customers protected, and actionable remediation delivered. Alongside alert triage and intrusion response, you’ll support sales, collaborate with Product to shape Huntress’ MDR service and platform, and have opportunities to contribute across Incident Response, Security Operations, Threat Hunting, and Detection Engineering. We’ll also support you in sharing your work through blogs, conference talks, webinars, and research publications that build your personal brand and the broader security community. This role follows Perth time (AWST), Monday to Friday, 8:00 am to 4:00 pm. Applicants based elsewhere in Australia are welcome, provided you are able to work these hours converted to your local time. Responsibilities:&nbsp;&nbsp; Triage, investigate, respond to, and remediate alerts generated by the Huntress platform. Review EDR/SIEM telemetry, log sources, and forensic artifacts to determine the root cause of attacks where possible and provide the remediation needed to remove the thre",
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Senior Manager, Security Operations Center Location: Remote Australia Compensation Range: $110,000 to $140,000 AUD base plus bonus and equity What You’ll Do:&nbsp; You’re a hands-on SOC Analyst who thrives on detecting and responding to cybercrime. You’ll triage Active Hands-On Keyboard intrusions, track attackers through networks, and help remove them before they achieve their objectives. You’ll contextualise endpoint telemetry, analyse logs, leverage forensic artifacts, and understand malware to uncover the full scope of an intrusion. You give a $ht about protecting customers and improving how the team operates, taking ownership of investigations and acting on the information available. You bring Warrior Spirit to complex incidents, staying resilient and composed under pressure. You are Outcome-Obsessed, measuring your work by the threats contained, customers protected, and actionable remediation delivered. Alongside alert triage and intrusion response, you’ll support sales, collaborate with Product to shape Huntress’ MDR service and platform, and have opportunities to contribute across Incident Response, Security Operations, Threat Hunting, and Detection Engineering. We’ll also support you in sharing your work through blogs, conference talks, webinars, and research publications that build your personal brand and the broader security community. This role follows Perth time (AWST), Monday to Friday, 8:00 am to 4:00 pm. Applicants based elsewhere in Australia are welcome, provided you are able to work these hours converted to your local time. Responsibilities:&nbsp;&nbsp; Triage, investigate, respond to, and remediate alerts generated by the Huntress platform. Review EDR/SIEM telemetry, log sources, and forensic artifacts to determine the root cause of attacks where possible and provide the remediation needed to remove the threat. Per",
       "source": {
         "id": "huntress-greenhouse",
         "name": "Greenhouse",
         "kind": "ats-public-feed",
         "url": "https://www.huntress.com/company/careers"
       },
-      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8039749003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8042471003",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
         "boardToken": "huntress",
-        "requisitionId": "100380",
+        "requisitionId": "100386",
         "sourceCategories": [
           "Security Analysis"
         ],
@@ -717,166 +539,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "huntress-greenhouse-7835871003",
-      "externalId": "7835871003",
-      "title": "Security Operations Analyst- Ireland",
-      "employer": "Huntress",
-      "location": {
-        "display": "Ireland",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-08-07",
-      "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote Ireland Compensation Range: €70,000 to €90,000 base plus bonus and equity What You’ll Do: Huntress is looking for a Security Operations Center Analyst to add to our growing team. In this role, you will get to triage, investigate, respond, and remediate a variety of intrusions on a daily basis. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies around the world from cyber-attacks and will have daily opportunities to progress your analyst skillset and accelerate your career growth. The Huntress Security Operations Center is an elite team of individuals who wake up every day to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. If you’re looking to accelerate your career and skills, this is the team for you! Responsibilities: Triage, investigate, and respond to alerts from the Huntress platform Perform tactical review of EDR telemetry, log sources, and forensic artifacts to determine the root cause of attacks where possible and provide remediations needed to remove the threat Perform tactical malware analysis as part of investigating and triaging alerts Investigate suspicious Microsoft M365 activity and provide remediations Assist in escalations from the Product Support team for threat-related and SOC-relevant questions Contribute to detection engineering creation and tuning efforts Contribute to projects focused on driving better outcomes for our analysts and partners Contribute to our collaboratively mentored team (we're all here to make each other better!) What You Bring To The Team: &nbsp; 2+ years experience in a SOC or Digital Forensics (DFIR) role Demonstrated experience with Windows, Linux, and MacOS as an attack surface Demonst",
-      "source": {
-        "id": "huntress-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://www.huntress.com/company/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/7835871003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "huntress",
-        "requisitionId": "100285",
-        "sourceCategories": [
-          "Security Analysis"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "security-operations",
-            "security-role"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": [
-          {
-            "id": "linux-basics",
-            "label": "Linux",
-            "matchedPhrase": "Linux",
-            "field": "description"
-          },
-          {
-            "id": "alert-triage",
-            "label": "Alert Triage",
-            "matchedPhrase": "Security Operations Center",
-            "field": "description"
-          },
-          {
-            "id": "endpoint-security",
-            "label": "Endpoint Security / EDR",
-            "matchedPhrase": "EDR",
-            "field": "description"
-          },
-          {
-            "id": "malware-analysis",
-            "label": "Malware Analysis",
-            "matchedPhrase": "malware analysis",
-            "field": "description"
-          },
-          {
-            "id": "digital-forensics",
-            "label": "Digital Forensics",
-            "matchedPhrase": "Digital Forensics",
-            "field": "description"
-          }
-        ]
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "id": "huntress-greenhouse-7835873003",
-      "externalId": "7835873003",
-      "title": "Security Operations Analyst- UK",
-      "employer": "Huntress",
-      "location": {
-        "display": "United Kingdom",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-08-07",
-      "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote UK Compensation Range: £62,000 to £70,500 base plus bonus and equity &nbsp; What You’ll Do: Huntress is looking for a Security Operations Center Analyst to add to our growing team. In this role, you will get to triage, investigate, respond, and remediate a variety of intrusions on a daily basis. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies around the world from cyber-attacks and will have daily opportunities to progress your analyst skillset and accelerate your career growth. The Huntress Security Operations Center is an elite team of individuals who wake up every day to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. If you’re looking to accelerate your career and skills, this is the team for you! Responsibilities: Triage, investigate, and respond to alerts from the Huntress platform Perform tactical review of EDR telemetry, log sources, and forensic artifacts to determine the root cause of attacks where possible and provide remediations needed to remove the threat Perform tactical malware analysis as part of investigating and triaging alerts Investigate suspicious Microsoft M365 activity and provide remediations Assist in escalations from the Product Support team for threat-related and SOC-relevant questions Contribute to detection engineering creation and tuning efforts Contribute to projects focused on driving better outcomes for our analysts and partners Contribute to our collaboratively mentored team (we're all here to make each other better!) What You Bring To The Team: &nbsp; 2+ years experience in a SOC or Digital Forensics (DFIR) role Demonstrated experience with Windows, Linux, and MacOS as an attack surface Demon",
-      "source": {
-        "id": "huntress-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://www.huntress.com/company/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/7835873003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "huntress",
-        "requisitionId": "100285",
-        "sourceCategories": [
-          "Security Analysis"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "security-operations",
-            "security-role"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": [
-          {
-            "id": "linux-basics",
-            "label": "Linux",
-            "matchedPhrase": "Linux",
-            "field": "description"
-          },
-          {
-            "id": "alert-triage",
-            "label": "Alert Triage",
-            "matchedPhrase": "Security Operations Center",
-            "field": "description"
-          },
-          {
-            "id": "endpoint-security",
-            "label": "Endpoint Security / EDR",
-            "matchedPhrase": "EDR",
-            "field": "description"
-          },
-          {
-            "id": "malware-analysis",
-            "label": "Malware Analysis",
-            "matchedPhrase": "malware analysis",
-            "field": "description"
-          },
-          {
-            "id": "digital-forensics",
-            "label": "Digital Forensics",
-            "matchedPhrase": "Digital Forensics",
-            "field": "description"
-          }
-        ]
-      }
-    },
-    {
-      "schemaVersion": 1,
       "id": "huntress-greenhouse-7743188003",
       "externalId": "7743188003",
       "title": "Security Operations Analyst - West Coast/Mountain Shift",
@@ -894,7 +556,7 @@
       "salaryRange": null,
       "datePosted": "2026-06-05",
       "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote, US (West Coast)&nbsp; Compensation Range: $100,000-$125,000 base plus bonus and equity. This role may be eligible for on-call/call-in pay in addition to base pay &nbsp; *The initial training period for this position will be Monday-Friday. Following training, the work schedule is subject to change and may include weekend or a 4x10 shift, depending on business requirements* &nbsp; What You’ll Do: Huntress is looking for a Security Operations Center Analyst to add to our growing team. In this role, you will get to triage, investigate, respond, and remediate a variety of intrusions on a daily basis. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies around the world from cyberattacks and will have daily opportunities to progress your analyst skillset and accelerate your career growth. The Huntress Security Operations Center is an elite team of individuals who wake up every day to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. If you’re looking to accelerate your career and skills, this is the team for you! Responsibilities: Triage, investigate, and respond to alerts coming in from the Huntress platform. Perform tactical review of EDR telemetry, log sources, and forensic artifacts to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat. Perform tactical malware analysis as part of investigating and triaging alerts. Investigate suspicious Microsoft M365 activity and provide remediations. Assist in escalations from the Product Support team for threat-related and SOC-relevant questions. Contribute to detection engineering creation and tuning efforts. Contribute to projects focused on",
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Manager, Security Operations Center Location: Remote, US (West Coast)&nbsp; Compensation Range: $100,000-$125,000 base plus bonus and equity. This role may be eligible for on-call/call-in pay in addition to base pay &nbsp; *The initial training period for this position will be Monday-Friday. Following training, the work schedule is subject to change and may include weekend or a 4x10 shift, depending on business requirements* &nbsp; What You’ll Do: Huntress is looking for a Security Operations Center Analyst to add to our growing team. In this role, you will get to triage, investigate, respond, and remediate a variety of intrusions on a daily basis. You’ll be surrounded by passionate individuals who are mission-driven to help protect companies around the world from cyberattacks and will have daily opportunities to progress your analyst skillset and accelerate your career growth. The Huntress Security Operations Center is an elite team of individuals who wake up every day to combat threat actors. You will have daily opportunities to progress your analysis skills while being at the forefront of what’s happening in the wild. If you’re looking to accelerate your career and skills, this is the team for you! Responsibilities: Triage, investigate, and respond to alerts coming in from the Huntress platform. Perform tactical review of EDR telemetry, log sources, and forensic artifacts to determine the root cause of attacks, where possible, and provide remediations needed to remove the threat. Perform tactical malware analysis as part of investigating and triaging alerts. Investigate suspicious Microsoft M365 activity and provide remediations. Assist in escalations from the Product Support team for threat-related and SOC-relevant questions. Contribute to detection engineering creation and tuning efforts. Contribute to projects focused on driving",
       "source": {
         "id": "huntress-greenhouse",
         "name": "Greenhouse",
@@ -902,9 +564,9 @@
         "url": "https://www.huntress.com/company/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/7743188003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -962,7 +624,7 @@
       "salaryRange": null,
       "datePosted": "2026-10-07",
       "skills": [],
-      "description": "&nbsp; What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 17M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Director, Engineering Location: Remote US, Only Compensation: $165,000 to $190,000 base plus bonus and equity What You’ll Do: Huntress is building an Agentic SOC. When our detection pipeline raises a signal, an LLM-based agent picks it up and investigates it end-to-end. It gathers telemetry across our products, reconstructs what happened, and makes a well-documented determination about whether the activity is malicious. Over time, it will take on more of the work itself, growing from resolving routine cases to acting fast when it finds an attack and handing analysts cases with the evidence already assembled.&nbsp; This system is meant to augment our analysts, not replace them. It takes the high-volume, repetitive work off their plates so they can focus on complex cases and hands-on keyboard intrusions where human expertise matters most. It also reduces toil in the rest of their day by using LLMs to pre-process the output of the tools analysts use constantly, so they start from a clear picture instead of raw telemetry. This isn’t a chatbot bolted onto a dashboard. The system investigates a large volume of signals a day across thousands of customer organizations. Many signals are benign, but some are live intrusions where minutes matter. The telemetry the system reads comes from environments where attackers are actively operating. Because the system makes real decisions, like closing an investigation or isolating a host, it has to be right, it has to show its work, and it has to know when to hand off to a person. As a Senior Software Engineer on the Agentic SOC team, you’ll build and ship core parts of this system. You’ll work closely with the team’s technical leads, SOC analysts, product researchers, and product managers. You’ll own significant pieces end-to-end, from an ambiguous problem to a production feature you can show is",
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: Director, Engineering Location: Remote US, Only Compensation: $165,000 to $190,000 base plus bonus and equity What You’ll Do: Huntress is building an Agentic SOC. When our detection pipeline raises a signal, an LLM-based agent picks it up and investigates it end-to-end. It gathers telemetry across our products, reconstructs what happened, and makes a well-documented determination about whether the activity is malicious. Over time, it will take on more of the work itself, growing from resolving routine cases to acting fast when it finds an attack and handing analysts cases with the evidence already assembled.&nbsp; This system is meant to augment our analysts, not replace them. It takes the high-volume, repetitive work off their plates so they can focus on complex cases and hands-on keyboard intrusions where human expertise matters most. It also reduces toil in the rest of their day by using LLMs to pre-process the output of the tools analysts use constantly, so they start from a clear picture instead of raw telemetry. This isn’t a chatbot bolted onto a dashboard. The system investigates a large volume of signals a day across thousands of customer organizations. Many signals are benign, but some are live intrusions where minutes matter. The telemetry the system reads comes from environments where attackers are actively operating. Because the system makes real decisions, like closing an investigation or isolating a host, it has to be right, it has to show its work, and it has to know when to hand off to a person. As a Senior Software Engineer on the Agentic SOC team, you’ll build and ship core parts of this system. You’ll work closely with the team’s technical leads, SOC analysts, product researchers, and product managers. You’ll own significant pieces end-to-end, from an ambiguous problem to a production feature you can show is working",
       "source": {
         "id": "huntress-greenhouse",
         "name": "Greenhouse",
@@ -970,9 +632,9 @@
         "url": "https://www.huntress.com/company/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8015561003",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -996,6 +658,116 @@
             "field": "title"
           }
         ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "huntress-greenhouse-8230131003",
+      "externalId": "8230131003",
+      "title": "SOC Support Specialist- Pacific Time Zone",
+      "employer": "Huntress",
+      "location": {
+        "display": "United States of America",
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "workplace": "unspecified",
+      "employmentType": "unspecified",
+      "experienceLevel": "unspecified",
+      "categories": [],
+      "salaryRange": null,
+      "datePosted": "2026-12-14",
+      "skills": [],
+      "description": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people who want to make a meaningful impact. Founded in 2015 by former NSA cyber operators, Huntress is a remote-first team working to make enterprise-grade cybersecurity accessible to businesses of all sizes. We work closely with security teams and service providers protecting complex environments, often without the time or headcount to handle it all. That’s why we build our technology in-house and back it with a 24/7 human-led Security Operations Center (SOC). As a result, our platform is never disconnected from the experts who manage it, ensuring our customers' protection. Huntress now secures more than 6M endpoints and 19M identities worldwide. Those numbers keep growing because more businesses rely on us to help carry the load and operate with more confidence. Every day, you can see that commitment in how we stand with our customers and how we show up for each other. &nbsp; Reports to: SOC Support Manager Location: Remote US Compensation Range: $50,000 to $65,000 base, plus bonus and equity; This role may be eligible for on-call/call-in pay in addition to base pay *This role requires being located in the Pacific Time Zone.* Role overview This is an entry-level partner-facing role on the SOC Support team. You will help partners understand and respond to security incidents while coordinating with Huntress Security Operations, Product Support, Engineering, Detection Engineering, Sales/CAM, and other internal teams. You will manage work across a global support queue and provide clear, calm communication through email, chat, and outbound phone calls. The role combines customer support, basic cybersecurity troubleshooting, structured escalation, incident communication, and disciplined follow-through. You will receive structured training and build independence progressively through shadowing, reverse shadowing, coached queue work, and increasingly independent partner interactions. What you’ll do Triage and manage work in the global SOC Support queue, balancing new requests, active incident work, follow-ups, research, and longer-running investigations. Provide clear, timely, and empathetic partner support through email, chat,and outbound phone calls for incident reports, escalations, SIEM-related questions, product behavior, and security concerns. Conduct or support outbound partner outreach for urgent or complex situations, including preparing from the incident context, confirming the partner-facing ask, communicating remediation guidance, documenting the conversation, and tracking next steps. Translate SOC findings, incident reports, log data, detections, and product behavior into practical guidance that partners can understand and act on. Lead or support partner calls for high-severity or complex incidents; keep the conv",
+      "source": {
+        "id": "huntress-greenhouse",
+        "name": "Greenhouse",
+        "kind": "ats-public-feed",
+        "url": "https://www.huntress.com/company/careers"
+      },
+      "applicationUrl": "https://job-boards.greenhouse.io/huntress/jobs/8230131003",
+      "dateImported": "2026-12-16T01:27:26.146Z",
+      "expiresAt": null,
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
+      "isDemo": false,
+      "extensions": {
+        "adapter": "greenhouse-job-board",
+        "boardToken": "huntress",
+        "requisitionId": "100494",
+        "sourceCategories": [
+          "SOC Support"
+        ],
+        "relevance": {
+          "reason": "Matched source title.",
+          "matchedSignals": [
+            "security-operations",
+            "description-confirmed-security-support"
+          ]
+        },
+        "skillMappingVersion": 1,
+        "skillMappings": [
+          {
+            "id": "siem",
+            "label": "SIEM",
+            "matchedPhrase": "SIEM",
+            "field": "description"
+          },
+          {
+            "id": "alert-triage",
+            "label": "Alert Triage",
+            "matchedPhrase": "SOC",
+            "field": "title"
+          }
+        ]
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "censys-greenhouse-8982830002",
+      "externalId": "8982830002",
+      "title": "Senior Detection and Deception Engineer, Applied AI, Intelligence",
+      "employer": "Censys",
+      "location": {
+        "display": "Remote",
+        "city": null,
+        "region": null,
+        "country": null
+      },
+      "workplace": "unspecified",
+      "employmentType": "unspecified",
+      "experienceLevel": "unspecified",
+      "categories": [],
+      "salaryRange": null,
+      "datePosted": "2026-12-11",
+      "skills": [],
+      "description": "&nbsp; Join the team turning internet intelligence into real-world security outcomes. Built on the world’s most comprehensive and&nbsp; accurate map of the Internet , the Censys Platform delivers real-time visibility and actionable intelligence needed to accelerate triage, investigate threats, hunt adversaries, and manage Internet exposure. We're trusted by half of the Fortune 500 and government agencies all around the world, and looking for people as passionate about the problems we're solving as we are.&nbsp; At Censys, we're on a mission to provide best in class internet visibility and intelligence to the global security community. Our platform helps security teams uncover hidden threats, gain actionable insights, and build proactive defense strategies. Trusted by organizations worldwide, Censys cuts through the noise to surface the most critical risks, enabling teams to respond faster, and stay ahead of attackers. We're constantly pushing the boundaries of what's possible to help our customers see and secure the internet more clearly than ever before. Location: This position is remote within the United States or Canada. Role Summary Censys is seeking a Senior Detection and Deception Engineer to join our Applied AI, Intelligence team. We're expanding how Censys observes adversary activity on the internet, and this team builds the sensors and detection capabilities behind that work. That work depends on SRE, data engineering, research, product, and legal. We're looking for an engineer who can help shape the system's architecture and work closely with those teams, keeping them informed about what we're building, what it costs, and where the risks are. You'll be one of the senior technical voices on the team. What You'll Do Share ownership of the sensor architecture with the team's other senior engineers: sensor and lure design, placement, network and capture paths, and the handoff into our data pipeline Help decide where sensors live on the internet and how, and maintain the placement model (provider, ASN, geography, IP reputation) that shows our coverage and what each new location adds Estimate and track infrastructure costs: model per-sensor and per-lure cost across compute, egress, storage, and managed services; contribute forecasts for planning; and catch cost surprises before the bill does Serve as one of the team's technical points of contact with SRE, data engineering, research, product, and legal; represent our requirements and dependencies, help agree on interfaces and timelines, and close the loop when plans change Assist with milestone planning: break work into tracked tasks, estimate it, raise risks and gaps in requirements early, and keep stakeholders current on status Help define and maintain the team's detection methodology (how tags are named, versioned, validated, and measured for precision), and author high-priority detections Mentor teammates across detection, deception, and infrastructure, and present the team's work at tech",
+      "source": {
+        "id": "censys-greenhouse",
+        "name": "Greenhouse",
+        "kind": "ats-public-feed",
+        "url": "https://censys.com/careers"
+      },
+      "applicationUrl": "https://job-boards.greenhouse.io/censys/jobs/8982830002",
+      "dateImported": "2026-12-16T01:27:26.146Z",
+      "expiresAt": null,
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
+      "isDemo": false,
+      "extensions": {
+        "adapter": "greenhouse-job-board",
+        "boardToken": "censys",
+        "requisitionId": "100326",
+        "sourceCategories": [
+          "Engineering"
+        ],
+        "relevance": {
+          "reason": "Matched source title.",
+          "matchedSignals": [
+            "threat-detection"
+          ]
+        },
+        "skillMappingVersion": 1,
+        "skillMappings": []
       }
     },
     {
@@ -1025,9 +797,9 @@
         "url": "https://censys.com/careers"
       },
       "applicationUrl": "https://job-boards.greenhouse.io/censys/jobs/8527413002",
-      "dateImported": "2026-11-23T18:17:34.056Z",
+      "dateImported": "2026-12-16T01:27:26.146Z",
       "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
+      "lastObservedAt": "2026-12-16T01:27:26.146Z",
       "isDemo": false,
       "extensions": {
         "adapter": "greenhouse-job-board",
@@ -1083,108 +855,12 @@
           }
         ]
       }
-    },
-    {
-      "schemaVersion": 1,
-      "id": "relay-greenhouse-8180077",
-      "externalId": "8180077",
-      "title": "GRC Administrator",
-      "employer": "Relay",
-      "location": {
-        "display": "Raleigh, NC",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-09-15",
-      "skills": [],
-      "description": "Relay is the Intelligent System of Action for the physical economy. While the digital revolution has often left the deskless workforce behind, we are closing that gap by transforming analog frontline operations into a data-rich, AI-powered ecosystem. We aren't just selling radios, we’re building the digital foundation for the 80% of the global workforce that doesn't work at a desk. Why Join Relay? A Proven Winner: Join a hyper-growth company trusted by over 10% of the Fortune 500, continuing to move upmarket with massive impact. High Value, High Impact: With 47% of our revenue from $100K+ ARR customers and 135% Net Revenue Retention (NRR), you'll be joining a company rooted in value creation. Market-Leading Innovation: The Relay platform captures 1 billion new data points weekly and features award-winning AI tools like TeamTranslate™, with 500% YoY growth. World-Class Leadership: Our stellar leadership team is built to help us scale toward our next major milestones. The Relay Culture: We’re dedicated to helping you do the best work of your life (BWIML), investing in your growth through L.I.T., living our CHASE values, and learning from incredibly talented, supportive teammates who make the work (and the wins) better every day. Now, here’s what we’re building, and where you come in. About the Role Relay is hiring a GRC Administrator to own our compliance program end-to-end. Reporting to the Sr. Manager of IT &amp; Security and working closely with the SVP of IT &amp; Security, you will run our active certification portfolio — SOC 2 Type II + HIPAA, ISO 27001:2022, and PCI DSS — and serve as our Drata expert, the GRC platform at the center of everything we do. You'll manage our external auditors directly from within Drata, keeping evidence, controls, and audit workflows moving so certifications land on schedule, every time. This is an ownership role, not a coordination role. The certification calendar, internal audit program, control library, policy lifecycle, and third-party vendor risk program will all be yours. And because compliance at Relay is a company-wide effort, your success depends on how well you work with department leaders across the entire organization — earning their trust, making their obligations clear and achievable, and holding the line on deadlines and requirements with professionalism and tact. If you can make compliance feel like a shared win rather than a burden, this role is built for you. About the Team You'll join a small, high-leverage IT &amp; Security team responsible for protecting a fast-growing, cloud-first company. We manage a broad technology stack — from identity and device management to SaaS administration and enterprise automation — and we operate as true partners to the business, not just a support function. We move fast, build thoughtfully, and take pride in running a tight, well-integrated environment. We deliberately run a lean internal team amplified by strategic partners and AI-driven tooling, so every mem",
-      "source": {
-        "id": "relay-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://relaypro.com/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/relaypro/jobs/8180077",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "relaypro",
-        "requisitionId": "460",
-        "sourceCategories": [
-          "IT & Security"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "security-compliance"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": []
-      }
-    },
-    {
-      "schemaVersion": 1,
-      "id": "relay-greenhouse-8179795",
-      "externalId": "8179795",
-      "title": "Senior Cybersecurity Analyst",
-      "employer": "Relay",
-      "location": {
-        "display": "Raleigh, NC",
-        "city": null,
-        "region": null,
-        "country": null
-      },
-      "workplace": "unspecified",
-      "employmentType": "unspecified",
-      "experienceLevel": "unspecified",
-      "categories": [],
-      "salaryRange": null,
-      "datePosted": "2026-09-15",
-      "skills": [],
-      "description": "Relay is the Intelligent System of Action for the physical economy. While the digital revolution has often left the deskless workforce behind, we are closing that gap by transforming analog frontline operations into a data-rich, AI-powered ecosystem. We aren't just selling radios, we’re building the digital foundation for the 80% of the global workforce that doesn't work at a desk. Why Join Relay? A Proven Winner: Join a hyper-growth company trusted by over 10% of the Fortune 500, continuing to move upmarket with massive impact. High Value, High Impact: With 47% of our revenue from $100K+ ARR customers and 135% Net Revenue Retention (NRR), you'll be joining a company rooted in value creation. Market-Leading Innovation: The Relay platform captures 1 billion new data points weekly and features award-winning AI tools like TeamTranslate™, with 500% YoY growth. World-Class Leadership: Our stellar leadership team is built to help us scale toward our next major milestones. The Relay Culture: We’re dedicated to helping you do the best work of your life (BWIML), investing in your growth through L.I.T., living our CHASE values, and learning from incredibly talented, supportive teammates who make the work (and the wins) better every day. Now, here’s what we’re building, and where you come in. About the Role Relay is hiring a Senior Cybersecurity Analyst to serve as the technical backbone of our security operations. Reporting to the Sr. Manager of IT &amp; Security and working closely with the SVP of IT &amp; Security, you will be the owner and subject matter expert for our core security platform — Palo Alto Cortex XDR and the day-to-day manager of our relationship with Palo Alto Unit 42, and various outside cybersecurity partners. This role is equal parts technical depth and organizational trust. You'll be the person every department at Relay works with when a security finding lands on their desk — which means your ability to communicate clearly, build relationships, and set the right tone matters as much as your ability to hunt threats, build tools and manage the tools. You'll need to be firm on what security requires while remaining a partner people genuinely want to work with. If you can hold that line with empathy and credibility, you'll thrive here. We especially value candidates who bring an offensive security mindset — the ability to think like an attacker in order to build stronger defenses, anticipate attack vectors, and design systems that are genuinely difficult to compromise. About the Team You'll join a small, high-leverage IT &amp; Security team responsible for protecting a fast-growing, cloud-first company. We manage a broad technology stack — from identity and device management to SaaS administration and enterprise automation — and we operate as true partners to the business, not just a support function. We move fast, build thoughtfully, and take pride in running a tight, well-integrated environment. We deliberately run a lean internal team",
-      "source": {
-        "id": "relay-greenhouse",
-        "name": "Greenhouse",
-        "kind": "ats-public-feed",
-        "url": "https://relaypro.com/careers"
-      },
-      "applicationUrl": "https://job-boards.greenhouse.io/relaypro/jobs/8179795",
-      "dateImported": "2026-11-23T18:17:34.056Z",
-      "expiresAt": null,
-      "lastObservedAt": "2026-11-23T18:17:34.056Z",
-      "isDemo": false,
-      "extensions": {
-        "adapter": "greenhouse-job-board",
-        "boardToken": "relaypro",
-        "requisitionId": "459",
-        "sourceCategories": [
-          "IT & Security"
-        ],
-        "relevance": {
-          "reason": "Matched source title.",
-          "matchedSignals": [
-            "cybersecurity"
-          ]
-        },
-        "skillMappingVersion": 1,
-        "skillMappings": []
-      }
     }
   ],
   "duplicateCount": 0,
   "rejectedCount": 0,
-  "relevanceRejectedCount": 102,
-  "unsafeUrlRejectedCount": 0,
+  "relevanceRejectedCount": 105,
+  "unsafeUrlRejectedCount": 1,
   "incompleteRejectedCount": 0,
   "diagnostics": [
     {
@@ -1199,35 +875,35 @@
     {
       "sourceId": "huntress-greenhouse",
       "status": "ok",
-      "recordsReceived": 45,
-      "relevanceRejected": 34,
-      "candidatesAccepted": 11,
+      "recordsReceived": 51,
+      "relevanceRejected": 44,
+      "candidatesAccepted": 7,
       "unsafeUrlRejected": 0,
       "incompleteRejected": 0
     },
     {
       "sourceId": "censys-greenhouse",
       "status": "ok",
-      "recordsReceived": 25,
-      "relevanceRejected": 24,
-      "candidatesAccepted": 1,
+      "recordsReceived": 20,
+      "relevanceRejected": 18,
+      "candidatesAccepted": 2,
       "unsafeUrlRejected": 0,
       "incompleteRejected": 0
     },
     {
       "sourceId": "relay-greenhouse",
       "status": "ok",
-      "recordsReceived": 25,
+      "recordsReceived": 24,
       "relevanceRejected": 23,
-      "candidatesAccepted": 2,
-      "unsafeUrlRejected": 0,
+      "candidatesAccepted": 0,
+      "unsafeUrlRejected": 1,
       "incompleteRejected": 0
     },
     {
       "sourceId": "brightedge-lever",
       "status": "ok",
-      "recordsReceived": 19,
-      "relevanceRejected": 19,
+      "recordsReceived": 18,
+      "relevanceRejected": 18,
       "candidatesAccepted": 0,
       "unsafeUrlRejected": 0,
       "incompleteRejected": 0
