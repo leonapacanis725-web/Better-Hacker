@@ -1,4 +1,3 @@
-Linux is a powerful part of a defender's toolkit. Practice navigating files, reviewing logs, and understanding system activity with Better Hacker: https://betterhacker.org #Linux #CyberSecurity
 Network visibility matters. Build familiarity with traffic inspection and the questions analysts ask when investigating unusual activity. Start learning at https://betterhacker.org #Networking #BlueTeam
 Your cybersecurity portfolio should show how you think, not just list tools. Practice documenting findings and explaining your reasoning with Better Hacker: https://betterhacker.org #CyberCareer #Portfolio
 Learn to separate signal from noise: verify what the evidence supports, record uncertainty, and avoid jumping to conclusions. Better Hacker: https://betterhacker.org #SecurityAnalysis
