@@ -53,7 +53,6 @@
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="graduation.css">
-  <meta name="better-hacker-checkout-endpoint" content="/api/create-checkout-session">
 
 </head>
 
@@ -2470,8 +2469,8 @@ Baseline: no approved account/privilege changes during this period.</pre></div><
         <li>Scenario-based interview drills with answer rubrics</li>
         <li>Portable progress backup and restore between browsers</li>
       </ul>
-      <p class="plan-note">Planned Pro benefits; secure checkout and paid access controls are not active yet.</p>
-      <button type="button" class="primary-button" data-checkout-plan="monthly">Choose Pro Monthly</button>
+      <p class="plan-note">Subscribe securely through Stripe. Pro access is subject to the membership access process.</p>
+      <a class="primary-button" href="https://buy.stripe.com/5kQbJ08dI1ES8x56tSdQQ00">Choose Pro Monthly</a>
     </article>
 
     <article class="card pricing-card pricing-card-best" aria-labelledby="plan-annual-name">
@@ -2485,24 +2484,13 @@ Baseline: no approved account/privilege changes during this period.</pre></div><
         <li>Full-year study roadmap with a guided 90-day SOC career plan</li>
         <li>Two months free compared with paying monthly for 12 months</li>
       </ul>
-      <p class="plan-note">Planned annual benefits. $69/year saves $26.88 (about 28%) versus $7.99 paid monthly for a full year.</p>
-      <button type="button" class="primary-button" data-checkout-plan="annual">Choose Pro Annual</button>
+      <p class="plan-note">Subscribe securely through Stripe. $69/year saves $26.88 (about 28%) versus paying monthly for 12 months.</p>
+      <a class="primary-button" href="https://buy.stripe.com/cNi7sKbpUabo4gPaK8dQQ01">Choose Pro Annual</a>
     </article>
   </div>
   <p class="plan-note">Graduation stays available to both Free and Pro learners: the Better Hacker Certificate of Completion is earned by completing the published requirements. It is an educational completion certificate, not an accredited qualification or third-party certification.</p>
 </section>
 
-<section id="checkout-panel" class="section checkout-panel" role="dialog" aria-labelledby="checkout-title" aria-describedby="checkout-description" hidden>
-  <h2 id="checkout-title" tabindex="-1">Review your Better Hacker plan</h2>
-  <p id="checkout-description">Confirm the plan below before continuing to secure Stripe checkout. No charge occurs until you submit payment on Stripe.</p>
-  <p><strong id="checkout-plan-name"></strong></p>
-  <p id="checkout-plan-price"></p>
-  <p id="checkout-plan-frequency"></p>
-  <p id="checkout-renewal-note"></p>
-  <p id="checkout-status" role="status" aria-live="polite"></p>
-  <button id="checkout-continue" class="primary-button" type="button">Continue to secure checkout</button>
-  <button class="secondary-button checkout-back" type="button">Back to plans</button>
-</section>
 
   <!-- Call To Action -->
   <section class="section cta-section">
@@ -2571,7 +2559,6 @@ Baseline: no approved account/privilege changes during this period.</pre></div><
 <script src="attack-box-ui.js"></script>
 <script src="jobs-ui.js"></script>
 <script src="graduation.js"></script>
-<script src="checkout.js"></script>
 <script>
   // Handle the return from Stripe after a successful checkout.
   (function () {
